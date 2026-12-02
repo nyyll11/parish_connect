@@ -1,8 +1,32 @@
 {
-  "name": "Parish App",
-  "short_name": "Parish",
+  "id": "/",
+  "name": "Parish Connect",
+  "short_name": "ParishConnect",
+  "description": "St. John Marie Vianney Parish Service Request, Appointment & Navigation App",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#FFD400",
-  "theme_color": "#5C3409"
+  "theme_color": "#5C3409",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }

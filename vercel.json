@@ -6,7 +6,7 @@
       "destination": "/api"
     },
     {
-      "source": "/((?!api/).*)",
+      "source": "/((?!api/|icons/|assets/|manifest\\.json|sw\\.js|images/).*)",
       "destination": "/index.html"
     }
   ]
