@@ -1,0 +1,8 @@
+{
+  "name": "Parish App",
+  "short_name": "Parish",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFD400",
+  "theme_color": "#5C3409"
+}
